@@ -3,7 +3,7 @@
         {
             "weight": "Heavyweight",
             "wba": "Murat GassievJuly 1, 2026<br>34\u20132 (1)",
-            "wbc": "Agit KabayelJune 27, 2026<br>27\u20130",
+            "wbc": "Agit KabayelJune 27, 2026<br>28\u20130",
             "ibf": "Filip Hrgovi\u0107August 29, 2026<br>21\u20131",
             "wbo": "Daniel DuboisMay 9, 2026<br>24\u20133"
         },
@@ -67,7 +67,7 @@
             "weight": "Lightweight",
             "wba": "Floyd SchofieldOctober 10, 2026<br>20\u20130",
             "wbc": "William ZepedaAugust 1, 2026<br>34\u20131",
-            "ibf": "vacant",
+            "ibf": "Andy CruzNovember 27, 2026<br>8\u20131",
             "wbo": "Abdullah MasonNovember 22, 2025<br>21\u20130"
         },
         {
@@ -100,16 +100,16 @@
         },
         {
             "weight": "Super flyweight/Junior bantamweight",
-            "wba": "David Jim\u00e9nezApril 20, 2024<br>18\u20131",
+            "wba": "David Jim\u00e9nezApril 20, 2024<br>19\u20131",
             "wbc": "Ricardo MalajikaSeptember 27, 2026<br>18\u20132",
             "ibf": "Andrew MoloneyJune 6, 2026<br>29\u20134 (1)",
-            "wbo": "Kenshiro TerajiJuly 20, 2026<br>26\u20132"
+            "wbo": "Kenshiro TerajiJuly 20, 2026<br>27\u20132"
         },
         {
             "weight": "Flyweight",
             "wba": "Sergio MendozaOctober 10, 2026<br>28\u20131",
             "wbc": "Sergio MendozaOctober 10, 2026<br>28\u20131",
-            "ibf": "Masamichi YabukiMarch 29, 2025<br>20\u20134",
+            "ibf": "Masamichi YabukiMarch 29, 2025<br>21\u20134",
             "wbo": "Anthony OlascuagaJuly 20, 2024<br>13\u20131"
         },
         {
@@ -150,11 +150,11 @@
             "rankings": [
                 "Alex Pereira",
                 "Magomed Ankalaev",
-                "Ji\u0159\u00ed Proch\u00e1zka",
-                "Dominick Reyes",
-                "Paulo Costa",
-                "Khalil Rountree Jr.",
                 "Navajo Stirling",
+                "Ji\u0159\u00ed Proch\u00e1zka",
+                "Paulo Costa",
+                "Dominick Reyes",
+                "Khalil Rountree Jr.",
                 "Reinier de Ridder",
                 "Alonzo Menifield",
                 "Bogdan Guskov"
@@ -172,8 +172,8 @@
                 "Joe Pyfer",
                 "Gregory Rodrigues",
                 "Anthony Hernandez",
-                "Abusupiyan Magomedov",
-                "Israel Adesanya"
+                "Ikram Aliskerov",
+                "Abusupiyan Magomedov"
             ]
         },
         {
@@ -188,8 +188,8 @@
                 "Gabriel Bonfim",
                 "Belal Muhammad",
                 "Mike Malott",
-                "Kevin Holland",
-                "Uro\u0161 Medi\u0107"
+                "Uro\u0161 Medi\u0107",
+                "Kevin Holland"
             ]
         },
         {
@@ -214,14 +214,14 @@
             "rankings": [
                 "Movsar Evloev",
                 "Diego Lopes",
+                "Kevin Vallejos",
                 "Lerone Murphy",
-                "Aljamain Sterling",
                 "Jean Silva",
+                "Aljamain Sterling",
                 "Arnold Allen",
                 "Pat Sabatini",
                 "Youssef Zalal",
-                "Aaron Pico",
-                "Kevin Vallejos"
+                "Aaron Pico"
             ]
         },
         {
@@ -249,9 +249,9 @@
                 "Brandon Royval",
                 "Tatsuro Taira",
                 "Lone'er Kavanagh",
-                "Asu Almabayev",
                 "Kyoji Horiguchi",
                 "Amir Albazi",
+                "Asu Almabayev",
                 "Brandon Moreno",
                 "Ramazan Temirov"
             ]
@@ -294,14 +294,14 @@
             "rankings": [
                 "Tatiana Suarez",
                 "Zhang Weili",
-                "Virna Jandiroba",
                 "Denise Gomes",
                 "Gillian Robertson",
                 "Fatima Kline",
                 "Piera Rodr\u00edguez",
                 "Iasmin Lucindo",
                 "Alexia Thainara",
-                "Loopy God\u00ednez"
+                "Loopy God\u00ednez",
+                "Yan Xiaonan"
             ]
         }
     ]
