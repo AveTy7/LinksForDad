@@ -2,299 +2,145 @@
   {
     "id": 1,
     "category": "NFL",
-    "title": "College GameDay",
-    "time": "08:00 AM ET",
-    "href": "https://mybuffstreams.plus/title-game/cfb/college-gameday-live-streams-links"
-  },
-  {
-    "id": 2,
-    "category": "NFL",
-    "title": "Buffstreams Buffalo Bulls vs Toledo Rockets",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/buffalo-bulls-toledo-rockets/1679257"
-  },
-  {
-    "id": 3,
-    "category": "NFL",
-    "title": "Buffstreams Miami Hurricanes vs Wake Forest Demon Deacons",
-    "time": "mon",
-    "href": "https://mybuffstreams.plus/cfb/miami-hurricanes-wake-forest-demon-deacons/1679258"
-  },
-  {
-    "id": 4,
-    "category": "NFL",
-    "title": "Buffstreams Mercer Bears vs North Dakota Fighting Sioux",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/north-dakota-fighting-sioux-mercer-bears/1679263"
-  },
-  {
-    "id": 5,
-    "category": "NFL",
-    "title": "Buffstreams Youngstown State Penguins vs Tennessee Tech",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/youngstown-state-penguins-tennessee-tech/1679264"
-  },
-  {
-    "id": 6,
-    "category": "NFL",
-    "title": "Buffstreams Baldwin Wallace Yellow Jackets vs Utica Pioneers",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/utica-pioneers-baldwin-wallace-yellow-jackets/1679273"
-  },
-  {
-    "id": 7,
-    "category": "NFL",
-    "title": "Buffstreams Cortland Red Dragons vs Merchant Marine Mariners",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/cortland-red-dragons-merchant-marine-mariners/1679274"
-  },
-  {
-    "id": 8,
-    "category": "NFL",
-    "title": "Buffstreams Endicott Gulls vs Springfield Pride",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/endicott-gulls-springfield-pride/1679275"
-  },
-  {
-    "id": 9,
-    "category": "NFL",
-    "title": "Buffstreams Southeastern Oklahoma State Savage Storm vs Central Missouri Mules",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/central-missouri-mules-southeastern-oklahoma-state-savage-storm/1679271"
-  },
-  {
-    "id": 10,
-    "category": "NFL",
-    "title": "Buffstreams Northeastern State Riverhawks vs Chadron State Eagles",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/northeastern-state-riverhawks-chadron-state-eagles/1679272"
-  },
-  {
-    "id": 11,
-    "category": "NFL",
-    "title": "Buffstreams Saint Johns Johnnies vs Depauw Tigers",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/saint-johns-johnnies-depauw-tigers/1679276"
-  },
-  {
-    "id": 12,
-    "category": "NFL",
-    "title": "Buffstreams UW",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/mary-hardin-baylor-crusaders-uw-whitewater-warhawks/1679277"
-  },
-  {
-    "id": 13,
-    "category": "NFL",
-    "title": "Buffstreams Wheaton Thunder vs Christopher Newport Captains",
-    "time": "Thu",
-    "href": "https://mybuffstreams.plus/cfb/wheaton-thunder-christopher-newport-captains/1679278"
-  },
-  {
-    "id": 14,
-    "category": "NFL",
-    "title": "Buffstreams Wisconsin Platteville Pioneers vs Hardin Simmons Cowboys",
-    "time": "mon",
-    "href": "https://mybuffstreams.plus/cfb/hardin-simmons-cowboys-wisconsin-platteville-pioneers/1679279"
-  },
-  {
-    "id": 15,
-    "category": "NFL",
-    "title": "Buffstreams Ferris State Bulldogs vs Michigan Tech Huskies",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/ferris-state-bulldogs-michigan-tech-huskies/1679282"
-  },
-  {
-    "id": 16,
-    "category": "NFL",
-    "title": "Buffstreams North Carolina Pembroke Braves vs Carson",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/north-carolina-pembroke-braves-carson-newman-eagles/1679283"
-  },
-  {
-    "id": 17,
-    "category": "NFL",
-    "title": "Buffstreams Slippery Rock vs Kutztown Golden Bears",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/slippery-rock-kutztown-golden-bears/1679284"
-  },
-  {
-    "id": 18,
-    "category": "NFL",
-    "title": "Buffstreams Prairie View A&M Panthers vs Alabama A&M Bulldogs",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/alabama-a-and-m-bulldogs-prairie-view-a-and-m-panthers/1679262"
-  },
-  {
-    "id": 19,
-    "category": "NFL",
-    "title": "Buffstreams Lamar Cardinals vs Austin Peay Governors",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/lamar-cardinals-austin-peay-governors/1679265"
-  },
-  {
-    "id": 20,
-    "category": "NFL",
-    "title": "Buffstreams Stephen F. Austin Lumberjacks vs Lehigh Mountain Hawks",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/lehigh-mountain-hawks-stephen-austin-lumberjacks/1679266"
-  },
-  {
-    "id": 21,
-    "category": "NFL",
-    "title": "Buffstreams Montana State Bobcats vs Harvard Crimson",
-    "time": "Mon",
-    "href": "https://mybuffstreams.plus/cfb/harvard-crimson-montana-state-bobcats/1679267"
-  },
-  {
-    "id": 22,
-    "category": "NFL",
-    "title": "Buffstreams South Dakota State vs Weber State Wildcats",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/weber-state-wildcats-south-dakota-state/1679268"
-  },
-  {
-    "id": 23,
-    "category": "NFL",
-    "title": "Buffstreams Linfield Wildcats vs Wartburg Knights",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/wartburg-knights-linfield-wildcats/1679280"
-  },
-  {
-    "id": 24,
-    "category": "NFL",
-    "title": "Buffstreams Colorado State Pueblo Thunderwolves vs Harding Bisons",
-    "time": "Thu",
-    "href": "https://mybuffstreams.plus/cfb/colorado-state-pueblo-thunderwolves-harding-bisons/1679281"
-  },
-  {
-    "id": 25,
-    "category": "NFL",
     "title": "Buffstreams Georgia Bulldogs vs Texas Longhorns",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/cfb/georgia-bulldogs-texas-longhorns/1679259"
   },
   {
-    "id": 26,
+    "id": 2,
     "category": "NFL",
     "title": "Buffstreams Tarleton State Texans vs Montana Grizzlies",
     "time": "Mon",
     "href": "https://mybuffstreams.plus/cfb/tarleton-state-texans-montana-grizzlies/1679269"
   },
   {
-    "id": 27,
+    "id": 3,
+    "category": "NFL",
+    "title": "Buffstreams Saint Johns Johnnies vs Depauw Tigers",
+    "time": "Upcoming",
+    "href": "https://mybuffstreams.plus/cfb/saint-johns-johnnies-depauw-tigers/1679276"
+  },
+  {
+    "id": 4,
+    "category": "NFL",
+    "title": "Buffstreams Wisconsin Platteville Pioneers vs Hardin Simmons Cowboys",
+    "time": "mon",
+    "href": "https://mybuffstreams.plus/cfb/hardin-simmons-cowboys-wisconsin-platteville-pioneers/1679279"
+  },
+  {
+    "id": 5,
+    "category": "NFL",
+    "title": "Buffstreams North Carolina Pembroke Braves vs Carson",
+    "time": "Upcoming",
+    "href": "https://mybuffstreams.plus/cfb/north-carolina-pembroke-braves-carson-newman-eagles/1679283"
+  },
+  {
+    "id": 6,
     "category": "NFL",
     "title": "Buffstreams UTSA Roadrunners vs North Texas Mean Green",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/cfb/utsa-roadrunners-north-texas-mean-green/1679261"
   },
   {
-    "id": 28,
+    "id": 7,
     "category": "NFL",
     "title": "Buffstreams Indiana Hoosiers vs UCLA Bruins",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/cfb/indiana-hoosiers-ucla-bruins/1681349"
   },
   {
-    "id": 29,
+    "id": 8,
     "category": "NFL",
     "title": "Buffstreams South Dakota Coyotes vs Northern Arizona",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/cfb/south-dakota-coyotes-northern-arizona/1679270"
   },
   {
-    "id": 30,
-    "category": "MMA",
-    "title": "UFC Fight Night: Adesanya vs Kopylov",
-    "time": "10:00 AM ET",
-    "href": "https://mybuffstreams.plus/title-game/ufc/ufc-fight-night-adesanya-vs-magomedov-live-streams-links"
-  },
-  {
-    "id": 31,
+    "id": 9,
     "category": "MMA",
     "title": "UFC 335: Oliveira vs. Lopes",
     "time": "05:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/ufc/ufc-335-oliveira-vs-lopes-live-streams-links"
   },
   {
-    "id": 32,
+    "id": 10,
     "category": "MMA",
     "title": "PFL MENA 12",
     "time": "10:00 AM ET",
     "href": "https://mybuffstreams.plus/title-game/other/pfl-mena-12-live-streams-links"
   },
   {
-    "id": 33,
+    "id": 11,
     "category": "Boxing",
     "title": "Litzy Adilene Vazquez vs Stephanie Pineiro",
     "time": "01:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/litzy-adilene-vazquez-vs-stephanie-pineiro-live-streams-links"
   },
   {
-    "id": 34,
+    "id": 12,
     "category": "Boxing",
     "title": "Conah Walker vs Alexis Rocha",
     "time": "02:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/conah-walker-vs-alexis-rocha-live-streams-links"
   },
   {
-    "id": 35,
+    "id": 13,
     "category": "Boxing",
     "title": "David Benavidez vs Michal Cieslak",
-    "time": "08:00 PM ET",
+    "time": "06:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/david-benavidez-vs-michal-cieslak-live-streams-links"
   },
   {
-    "id": 36,
+    "id": 14,
     "category": "Boxing",
     "title": "Israil Madrimov vs Seymur Isayev",
     "time": "10:00 AM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/israil-madrimov-vs-seymur-isayev-live-streams-links"
   },
   {
-    "id": 37,
+    "id": 15,
     "category": "Boxing",
     "title": "Anthony Joshua vs Tyson Fury",
     "time": "04:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/anthony-joshua-vs-tyson-fury-live-streams-links"
   },
   {
-    "id": 38,
+    "id": 16,
     "category": "Boxing",
     "title": "Dmitry Bivol vs Callum Smith",
     "time": "09:00 AM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/dmitry-bivol-vs-callum-smith-live-streams-links"
   },
   {
-    "id": 39,
+    "id": 17,
     "category": "Boxing",
     "title": "Michel Soro vs George Liddard",
     "time": "02:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/michel-soro-vs-george-liddard-live-streams-links"
   },
   {
-    "id": 40,
+    "id": 18,
     "category": "Boxing",
     "title": "Luis Alberto Lopez vs Angel Daniel Garcia Molina",
     "time": "07:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/luis-alberto-lopez-vs-angel-daniel-garcia-molina-live-streams-links"
   },
   {
-    "id": 41,
+    "id": 19,
     "category": "Boxing",
     "title": "Erislandy Lara vs Tim Tszyu",
     "time": "08:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/boxing/erislandy-lara-vs-tim-tszyu-live-streams-links"
   },
   {
-    "id": 42,
+    "id": 20,
     "category": "NBA",
     "title": "Buffstreams Detroit Pistons vs Boston Celtics",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nba/detroit-pistons-boston-celtics/1679608"
   },
   {
-    "id": 43,
+    "id": 21,
     "category": "NBA",
     "title": "Buffstreams Portland Trail Blazers vs Memphis Grizzlies",
     "time": "Upcoming",
