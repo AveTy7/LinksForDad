@@ -2,114 +2,114 @@
   {
     "id": 1,
     "category": "NFL",
+    "title": "NFL Network",
+    "time": "09:30 AM ET",
+    "href": "https://mybuffstreams.plus/title-game/nfl/nfl-network-live-streams-links"
+  },
+  {
+    "id": 2,
+    "category": "NFL",
+    "title": "NFL Redzone",
+    "time": "01:00 PM ET",
+    "href": "https://mybuffstreams.plus/title-game/nfl/nfl-redzone-live-streams-links"
+  },
+  {
+    "id": 3,
+    "category": "NFL",
     "title": "Buffstreams Atlanta Falcons vs Detroit Lions",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/detroit-lions-atlanta-falcons/1539333"
   },
   {
-    "id": 2,
+    "id": 4,
     "category": "NFL",
     "title": "Buffstreams Chicago Bears vs Jacksonville Jaguars",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/chicago-bears-jacksonville-jaguars/1539334"
   },
   {
-    "id": 3,
+    "id": 5,
     "category": "NFL",
     "title": "Buffstreams Cleveland Browns vs Cincinnati Bengals",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/cleveland-browns-cincinnati-bengals/1539335"
   },
   {
-    "id": 4,
+    "id": 6,
     "category": "NFL",
     "title": "Buffstreams New Orleans Saints vs Green Bay Packers",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/new-orleans-saints-green-bay-packers/1539336"
   },
   {
-    "id": 5,
+    "id": 7,
     "category": "NFL",
     "title": "Buffstreams New York Giants vs San Francisco 49ers",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/new-york-giants-san-francisco-49ers/1539337"
   },
   {
-    "id": 6,
+    "id": 8,
     "category": "NFL",
     "title": "Buffstreams Tampa Bay Buccaneers vs Los Angeles Chargers",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/los-angeles-chargers-tampa-bay-buccaneers/1539338"
   },
   {
-    "id": 7,
+    "id": 9,
     "category": "NFL",
     "title": "Buffstreams Tennessee Titans vs Washington Commanders",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/washington-commanders-tennessee-titans/1539339"
   },
   {
-    "id": 8,
+    "id": 10,
     "category": "NFL",
     "title": "Buffstreams Arizona Cardinals vs Philadelphia Eagles",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/philadelphia-eagles-arizona-cardinals/1539340"
   },
   {
-    "id": 9,
+    "id": 11,
     "category": "NFL",
     "title": "Buffstreams Denver Broncos vs Miami Dolphins",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/denver-broncos-miami-dolphins/1539341"
   },
   {
-    "id": 10,
+    "id": 12,
     "category": "NFL",
     "title": "Buffstreams Minnesota Vikings vs Carolina Panthers",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/minnesota-vikings-carolina-panthers/1539342"
   },
   {
-    "id": 11,
+    "id": 13,
     "category": "NFL",
     "title": "Buffstreams New England Patriots vs Buffalo Bills",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/new-england-patriots-buffalo-bills/1539343"
   },
   {
-    "id": 12,
+    "id": 14,
     "category": "NFL",
     "title": "Buffstreams Pittsburgh Steelers vs Houston Texans",
     "time": "Upcoming",
     "href": "https://mybuffstreams.plus/nfl/pittsburgh-steelers-houston-texans/1539344"
   },
   {
-    "id": 13,
-    "category": "NFL",
-    "title": "Buffstreams South Dakota Coyotes vs Northern Arizona",
-    "time": "Upcoming",
-    "href": "https://mybuffstreams.plus/cfb/south-dakota-coyotes-northern-arizona/1679270"
-  },
-  {
-    "id": 14,
+    "id": 15,
     "category": "MMA",
     "title": "UFC 335: Oliveira vs. Lopes",
     "time": "05:00 PM ET",
     "href": "https://mybuffstreams.plus/title-game/ufc/ufc-335-oliveira-vs-lopes-live-streams-links"
   },
   {
-    "id": 15,
+    "id": 16,
     "category": "MMA",
     "title": "PFL MENA 12",
     "time": "10:00 AM ET",
     "href": "https://mybuffstreams.plus/title-game/other/pfl-mena-12-live-streams-links"
-  },
-  {
-    "id": 16,
-    "category": "Boxing",
-    "title": "David Benavidez vs Michal Cieslak",
-    "time": "06:00 PM ET",
-    "href": "https://mybuffstreams.plus/title-game/boxing/david-benavidez-vs-michal-cieslak-live-streams-links"
   },
   {
     "id": 17,
